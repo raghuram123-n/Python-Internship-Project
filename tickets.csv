@@ -1,0 +1,32 @@
+ticket_id,customer_id,customer_name,category,description,date_received,priority,status,resolution_note
+TKT001,CUS001,AK,payment,money deducted but order not placed,2026-12-13,High,In Progress,
+TKT002,CUS002,Kittu,service,the customer service is not responding,2026-12-11,Medium,Open,
+TKT003,CUS003,Harsha,delivery,didnt recieved the parcel,2026-12-13,High,Open,
+TKT004,CUS004,Raghu,Login,unavble to login to account,2026-12-13,Low,Resolved,removed bug in login page
+TKT005,CUS005,Ananya,Refund,refund not received after cancellation,2026-12-10,High,Pending,
+TKT006,CUS006,Vikram,Account,unable to update registered mobile number,2026-12-09,Medium,In Progress,
+TKT007,CUS007,Meera,Payment,payment failed but amount is showing as deducted,2026-12-08,High,Resolved,payment status corrected and amount refunded
+TKT008,CUS008,Arjun,Delivery,package tracking has not updated,2026-12-12,Low,Open,
+TKT009,CUS009,Sneha,Technical,application closes when opening order history,2026-12-07,High,In Progress,
+TKT010,CUS010,Rahul,Subscription,unable to cancel monthly subscription,2026-12-06,Medium,Pending,
+TKT011,CUS011,Divya,Billing,invoice contains an incorrect amount,2026-12-05,Medium,Resolved,invoice corrected and sent to customer
+TKT012,CUS012,Kiran,Login,password reset link is not working,2026-12-13,High,Open,
+TKT013,CUS013,Pooja,Product,received a different product from the one ordered,2026-12-04,High,In Progress,
+TKT014,CUS014,Naveen,Payment,discount was not applied during checkout,2026-12-03,Low,Resolved,eligible discount applied to the order
+TKT015,CUS015,Ishita,Account,customer cannot edit profile address,2026-12-02,Medium,Open,
+TKT016,CUS016,Manoj,Delivery,delivery address needs to be corrected,2026-12-11,High,Pending,
+TKT017,CUS017,Akhil,Refund,refund status has not changed,2026-12-01,Medium,In Progress,
+TKT018,CUS018,Sana,Technical,search feature is returning no results,2026-12-10,High,Resolved,search indexing issue fixed
+TKT019,CUS019,Rohit,Service,customer requested a callback from support,2026-12-09,Low,Open,
+TKT020,CUS020,Keerthana,Security,account verification code is not arriving,2026-12-08,High,Pending,
+TKT021,CUS021,Aditya,Order,unable to download order confirmation,2026-12-07,Low,Resolved,confirmation document generated and shared
+TKT022,CUS022,Lavanya,Billing,duplicate charge appears on the statement,2026-12-06,High,In Progress,
+TKT023,CUS023,Sandeep,Delivery,parcel marked delivered but not received,2026-12-05,High,Open,
+TKT024,CUS024,Nisha,Subscription,subscription renewal date is displayed incorrectly,2026-12-04,Medium,Resolved,renewal date corrected in the account
+TKT025,CUS025,Varun,Product,product information page is not loading,2026-12-03,Medium,Pending,
+TKT026,CUS026,Madhavi,Account,customer wants to change email address,2026-12-02,Low,Open,
+TKT027,CUS027,Teja,Payment,wallet balance was not updated after adding funds,2026-12-12,High,In Progress,
+TKT028,CUS028,Farah,Refund,customer received partial refund instead of full amount,2026-12-11,Medium,Resolved,remaining refund amount processed
+TKT029,CUS029,Gautham,Technical,notifications are not appearing in the application,2026-12-10,Low,Open,
+TKT030,CUS030,Riya,Login,account gets locked after a valid password is entered,2026-12-09,High,Pending,
+TKT031,CUS025,HArsha,delivery,wrong product received,2026-12-13,Medium,Resolved,Item replaced
